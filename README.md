@@ -12,7 +12,7 @@
   <a href="#published-on-aws">Read my writing</a>
 </p>
 
-### Hello, I’m Shreya.
+# Hello, I’m Shreya.
 
 **AI/ML Consultant at AWS · Forward deployed engineering · San Francisco Bay Area**
 
@@ -30,32 +30,21 @@ Previously **AWS Professional Services** and **Citi**. Master of Computer Scienc
 
 ## Selected builds
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://shraiyya.github.io/Portfolio/demos/portfolio-builder/"><img src="assets/studio.svg" width="100%" alt="Try Portfolio Builder Studio" /></a>
+<a href="https://shraiyya.github.io/Portfolio/demos/portfolio-builder/"><img src="assets/studio.svg" width="440" alt="Try Portfolio Builder Studio" /></a>
 <p>Match resume claims to evidence and review an HTML portfolio before exporting. Runs locally in your browser.</p>
-<p><a href="https://shraiyya.github.io/Portfolio/demos/portfolio-builder/"><strong>Open Studio ↗</strong></a> &nbsp; <a href="https://github.com/shraiyya/UCI-Capstone-Project-2024">Source &amp; evaluation</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://shraiyya.github.io/Portfolio/demos/carify/"><img src="assets/carify.svg" width="100%" alt="Try Carify" /></a>
+<p><a href="https://shraiyya.github.io/Portfolio/demos/portfolio-builder/"><strong>Open Portfolio Builder Studio ↗</strong></a> &nbsp; <a href="https://github.com/shraiyya/UCI-Capstone-Project-2024">Source &amp; evaluation</a></p>
+
+<a href="https://shraiyya.github.io/Portfolio/demos/carify/"><img src="assets/carify.svg" width="440" alt="Try Carify" /></a>
 <p>Explore vehicle ownership costs using EPA efficiency records and your own driving and budget assumptions.</p>
 <p><a href="https://shraiyya.github.io/Portfolio/demos/carify/"><strong>Explore Carify ↗</strong></a> &nbsp; <a href="https://github.com/shraiyya/Carify">Source &amp; evaluation</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://shraiyya.github.io/Portfolio/demos/mentorhub/"><img src="assets/mentorhub.svg" width="100%" alt="Try MentorHub" /></a>
+
+<a href="https://shraiyya.github.io/Portfolio/demos/mentorhub/"><img src="assets/mentorhub.svg" width="440" alt="Try MentorHub" /></a>
 <p>Find a mentor, plan a session, and shape a learning roadmap. A transparent matching demo with fictional profiles.</p>
 <p><a href="https://shraiyya.github.io/Portfolio/demos/mentorhub/"><strong>Meet MentorHub ↗</strong></a> &nbsp; <a href="https://github.com/shraiyya/Microsoft-Engage-2021">Source &amp; evaluation</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/shraiyya/Final-year-Capstone-Project"><img src="assets/research.svg" width="100%" alt="Explore genomic classification research" /></a>
+
+<a href="https://github.com/shraiyya/Final-year-Capstone-Project"><img src="assets/research.svg" width="440" alt="Explore genomic classification research" /></a>
 <p>Research artifacts exploring genomic classification with Markov models, convolutional networks, and explainable AI.</p>
-<p><a href="https://github.com/shraiyya/Final-year-Capstone-Project"><strong>Explore the research ↗</strong></a></p>
-</td>
-</tr>
-</table>
+<p><a href="https://github.com/shraiyya/Final-year-Capstone-Project"><strong>Explore genomic classification research ↗</strong></a></p>
 
 <sub>The three browser demos are 2026 AI-assisted modernizations. Repositories credit the original work and document their small synthetic evaluations and limitations.</sub>
 
