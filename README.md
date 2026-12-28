@@ -30,10 +30,12 @@ How do you retrieve evidence when answering one part of a question depends on wh
 
 ## Selected projects
 
-- [**Portfolio Builder**](https://github.com/shraiyya/UCI-Capstone-Project-2024). My team built a React and Node.js app that turns a résumé into a portfolio, checks for missing keywords and recommends jobs.
-- [**Carify**](https://github.com/shraiyya/Carify). I led a team of five building a web app to estimate maintenance costs and compare car models. We published our work in IRJET in 2022.
-- [**MentorHub**](https://github.com/shraiyya/Microsoft-Engage-2021). I built a mentorship app that pairs students with senior peers and gives mentors and administrators separate dashboards.
-- [**CitiBridge**](https://github.com/shraiyya/CitiBridge_SpringBoot). Our team built a sector-based recommendation app for Nifty 50 stocks with Spring Boot and Angular.
+- [**Portfolio Builder Studio**](https://github.com/shraiyya/UCI-Capstone-Project-2024): local resume evidence matching and reviewed HTML export. [Try it](https://shraiyya.github.io/Portfolio/demos/portfolio-builder/).
+- [**Carify**](https://github.com/shraiyya/Carify): vehicle ownership costs using EPA efficiency records and buyer assumptions. [Try it](https://shraiyya.github.io/Portfolio/demos/carify/).
+- [**MentorHub**](https://github.com/shraiyya/Microsoft-Engage-2021): mentor matching, session planning, and learning roadmaps with fictional data. [Try it](https://shraiyya.github.io/Portfolio/demos/mentorhub/).
+- [**Genomic classification research**](https://github.com/shraiyya/Final-year-Capstone-Project): Markov models, convolutional networks, and explainable AI research artifacts.
+
+The browser demos are 2026 AI-assisted modernizations. Each repository credits the original work and documents its small synthetic evaluations and limitations.
 
 Previously, I built a contract review assistant at AWS Professional Services and banking software at Citi. I earned my Master of Computer Science at UC Irvine in 2024. [Explore my internships, research and certifications](https://shraiyya.github.io/Portfolio/#about).
 
